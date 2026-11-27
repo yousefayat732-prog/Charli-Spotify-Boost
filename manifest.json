@@ -1,0 +1,12 @@
+{
+  "name": "Charli Spotify Boost",
+  "description": "Reversible cover-effect profiles and on-demand UI diagnostics. Preview; check Spotify compatibility before use.",
+  "preview": "preview.png",
+  "main": "charli-spotify-boost.js",
+  "readme": "README.md",
+  "tags": [
+    "performance",
+    "gaming",
+    "utility"
+  ]
+}

@@ -1,0 +1,2 @@
+# v1.2.0 Preview
+Distinct scoped profile CSS, optional native game monitoring, native release check and hash-verified download, Marketplace manifest and concept preview. Actual Spotify compatibility, real performance and live game transitions are not verified. Not yet published. No Spotify files changed.

@@ -1,0 +1,1 @@
+No third-party code is bundled in the JavaScript extension. Spicetify is a separate prerequisite. Speedify and Memory Sentry were evaluated conceptually in the previous phase and are not bundled. Spotify and Spicetify names identify compatibility only; no affiliation or endorsement.
